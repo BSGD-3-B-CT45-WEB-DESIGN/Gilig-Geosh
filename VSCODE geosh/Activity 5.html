@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Beethoven - Hero Page</title>
+    <link rel="icon" href="Beethoven.5.jpg" type="image/png">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(180deg, #0a0800 0%, #1a1200 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            overflow: hidden;
+            position: relative;
+        }
+        body::before {
+            content: '';
+            position: absolute;
+            width: 600px; height: 600px;
+            background: radial-gradient(circle, #f5c84222 0%, transparent 70%);
+            top: 50%; left: 50%;
+            transform: translate(-50%, -50%);
+        }
+        .hero { position: relative; max-width: 700px; padding: 40px 20px; }
+        .hero-tag {
+            font-size: 12px; letter-spacing: 4px;
+            color: #f5c842; text-transform: uppercase; margin-bottom: 16px;
+        }
+        .hero-title {
+            font-size: clamp(36px, 6vw, 72px);
+            font-weight: 900; line-height: 1.1; margin-bottom: 20px;
+            text-shadow: 0 0 40px #f5c84244;
+        }
+        .hero-title span { color: #f5c842; }
+        .hero-sub {
+            font-size: 16px; color: #bba96a;
+            line-height: 1.7; margin-bottom: 36px;
+        }
+        .hero-btns { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+        .btn-primary {
+            padding: 14px 32px; background: #f5c842; color: #000;
+            font-weight: bold; font-size: 15px; border: none;
+            border-radius: 8px; cursor: pointer;
+            transition: background 0.3s, box-shadow 0.3s;
+        }
+        .btn-primary:hover { background: #c8a000; box-shadow: 0 0 20px #f5c84288; }
+        .btn-outline {
+            padding: 14px 32px; background: transparent;
+            color: #f5c842; font-weight: bold; font-size: 15px;
+            border: 2px solid #f5c842; border-radius: 8px; cursor: pointer;
+            transition: background 0.3s, color 0.3s;
+        }
+        .btn-outline:hover { background: #f5c842; color: #000; }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <p class="hero-tag">✦ Now Playing</p>
+        <h1 class="hero-title">Discover the <span>Genius</span><br>of Beethoven</h1>
+        <p class="hero-sub">Immerse yourself in the timeless masterpieces of Ludwig van Beethoven. Experience the power of classical music like never before.</p>
+        <div class="hero-btns">
+            <button class="btn-primary">▶ Play Now</button>
+            <button class="btn-outline">Explore Symphonies</button>
+        </div>
+    </div>
+</body>
+</html>
